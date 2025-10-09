@@ -43,3 +43,7 @@ The application will be available at `http://localhost:8080`.
 # Committing
 
 *   **Semantic Commits:** All commits should follow the semantic commit convention.
+
+# Git Flow
+
+*   **Finishing a feature:** See the [Git Flow Configuration](docs/CONFIG.md) for instructions on how to finish a feature branch.
